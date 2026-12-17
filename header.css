@@ -1,0 +1,164 @@
+
+/*************** HEADER OG MENU ****************/
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 5px 20px;
+}
+
+.site-logo {
+    width: auto;
+    margin: 0;
+    display: flex;
+    align-items: center;
+     transform: translateY(-5px);
+}
+.site-logo img {
+    width: 120px;
+    height: auto;
+    display: block;
+}
+
+.site-nav {
+    margin: 0;
+    padding: 0;
+    align-self: center;
+}
+
+.site-nav .burger {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.site-nav .burger .line {
+    display: block;
+    width: 28px;
+    height: 7px;
+    background-color: #40143f;
+}
+
+.site-nav [popover] {
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+.menu-list {
+    padding: 10px;
+    list-style: none;
+}
+
+.menu-list a {
+    display: block;
+    padding: 0.4rem 0;
+    color: #50134d;
+    text-decoration: none;
+}
+
+@media (width > 600px) {
+
+    .site-nav .burger {
+        display: none;
+    }
+
+    .site-nav .menu-list {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        position: static;
+        gap: 30px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        background: transparent;
+    }
+
+    .site-nav .menu-item {
+        font-size: 14px;
+        font-weight: 700;
+        margin: 0 15px;
+        font-family: "Lucida Sans", sans-serif;
+        color: #50134d;
+    }
+}
+.site-logo {
+    width: auto !important;
+}
+
+.site-logo img {
+    width: 200px !important;
+    height: auto !important;
+    max-width: none !important;
+}
+
+
+
+
+/* muuuuuus */
+
+body,
+body * {
+    cursor: url(./favicon.ico) 16 16, auto !important;
+}
+
+h1,h2{
+    font-family:  "Lucida Sans", sans-serif !important;
+    font-weight: bold !important;
+}
+p{
+    font-family: 'Times New Roman', Times, serif !important;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px 40px;
+    border-top: 1px solid #DFDFDF;
+    color: #50134D;
+    font-size: 13px;
+}
+
+.footer p {
+    padding: 0;
+    font-size: 13px;
+    color: #50134D;
+}
+
+.footer a {
+    color: #50134D;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-links,
+.footer-socials {
+    display: flex;
+    gap: 20px;
+}
+
+
+

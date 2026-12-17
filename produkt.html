@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>produkt</title>
+    <link rel="stylesheet" href="shop.css">
+    
+</head>
+
+<body>
+    
+<a class="back-link" href="shop.html">← Back to shop</a>
+
+    <main class="produkt-page">
+            
+
+        <div class="produkt-page-images" id="produkt-images"></div>
+
+        <div class="produkt-page-info">
+            <h1 id="produkt-name"></h1>
+            <p id="produkt-price"></p>
+            <hr>
+
+            <button class="btn-cart">Add to cart</button>
+
+            <button class="btn-paypal">
+                <span>Pay with</span>
+                <img src="./shop billeder/paypal-logo.webp" alt="PayPal">
+            </button>
+
+            <hr>
+
+            <p id="produkt-description"></p>
+            <p>Always handmade, from deadstock.</p>
+            <p id="produkt-fits"></p>
+        </div>
+    </main>
+
+    <hr class="see-also-divider">
+
+    <section class="see-also">
+        <h2>See also</h2>
+        <div class="see-also-strip" id="see-also"></div>
+    </section>
+
+    <script src="script.js"></script>
+
+    <script>
+        // Read the product ID from the URL
+        const params = new URLSearchParams(window.location.search);
+        const id = params.get("id");
+
+        // Find the matching product
+        const produkt = products.find(p => p.id === id);
+
+        // Fill in the page
+        if (produkt) {
+
+            document.title = produkt.name;
+
+            document.getElementById("produkt-name").textContent = produkt.name;
+            document.getElementById("produkt-price").textContent = produkt.price;
+            document.getElementById("produkt-description").textContent = produkt.description;
+
+            if (produkt.fits) {
+                document.getElementById("produkt-fits").textContent = "Fits: " + produkt.fits;
+            }
+
+            // Show product images
+            const imageBox = document.getElementById("produkt-images");
+
+            produkt.images.forEach(src => {
+                imageBox.innerHTML += `
+                    <img src="${src}" alt="${produkt.name}">
+                `;
+            });
+
+            // Products shown in "See also"
+            const seeAlsoIds = [
+                "sailbag01",
+                "beltbag03",
+                "bootyshorts03",
+                "tubetop02",
+                "miniskirt02",
+                "beanie02"
+            ];
+
+            const seeAlsoBox = document.getElementById("see-also");
+
+            seeAlsoIds
+                .filter(otherId => otherId !== id)
+                .forEach(otherId => {
+
+                    const other = products.find(p => p.id === otherId);
+
+                    if (other) {
+                        seeAlsoBox.innerHTML += `
+                            <a class="see-also-card" href="produkt.html?id=${other.id}">
+                                <img src="${other.images[0]}" alt="${other.name}">
+                                <h3>${other.name}</h3>
+                                <p>${other.price}</p>
+                            </a>
+                        `;
+                    }
+                });
+
+        } else {
+            document.getElementById("produkt-name").textContent = "Product not found";
+        }
+    </script>
+
+</body>
+</html>

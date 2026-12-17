@@ -1,0 +1,152 @@
+/* Reset */
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+img {
+width: 100%;
+height: auto;
+display: block;
+align-self: center;
+object-fit: cover;
+}
+
+
+
+/* Navigation */
+
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px 40px;
+    border-top: 1px solid #DFDFDF;
+    color: #50134D;
+    font-size: 13px;
+}
+
+.footer p {
+    padding: 0;
+    font-size: 13px;
+    color: #50134D;
+}
+
+.footer a {
+    color: #50134D;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-links,
+.footer-socials {
+    display: flex;
+    gap: 20px;
+}
+@media (width > 600px) {
+.footer {
+padding: 20px 25px;
+}
+
+.footer-content {
+flex-direction: row;
+justify-content: space-between;
+width: 100%;
+padding-top: 15px;
+}
+}
+
+/* forside */
+
+.forside {
+margin: 0;
+}
+
+.forside main {
+margin: 0;
+padding: 0;
+max-width: none;
+}
+
+.forsidebillede {
+display: grid;
+grid-template-columns: 1fr 1fr;
+width: 100%;
+margin: 0;
+padding: 0;
+gap: 0;
+}
+
+.forsidebillede img {
+width: 100%;
+aspect-ratio: 2/3;
+object-fit: cover;
+margin-bottom: 70px;
+}
+
+.drop1 {
+display: flex;
+gap: 20px;
+overflow-x: auto;
+scrollbar-width: none;
+padding-bottom: 70px;
+}
+
+.drop1 img {
+flex: 0 0 25%;
+width: 25%;
+aspect-ratio: 2/3;
+object-fit: cover;
+display: block;
+}
+
+.forside h2 {
+margin-top: 70px;
+margin-bottom: 10px;
+padding-left: 15px;
+color: #50134d;
+ font-family: "Lucida Sans", sans-serif;
+
+
+}
+
+.forside main a[href="collabs.html"] img {
+width: 100%;
+height: auto;
+display: block;
+}
+.forsidebillede {
+    position: relative;
+}
+
+.shop-now {
+   
+
+  
+  
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    background-color: #50134D;
+    color: white;
+    padding: 16px 35px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: "Lucida Sans", sans-serif;
+
+    border-radius: 20px;
+}
+
+h1{
+ font-family: "Lucida Sans", sans-serif;
+
+}

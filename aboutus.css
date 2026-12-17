@@ -1,0 +1,213 @@
+.about-us {
+    width: 100%;
+    padding: 20px;
+}
+
+/* Teksten */
+.about-text p {
+    padding: 0;
+    color: #50134D;
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 30px;
+    text-align: left;
+    margin: 0px 100px;
+    margin-top: 100px;
+}
+
+
+/* Hjertet */
+.heart {
+    text-align: center;
+    font-size: 22px;
+    margin: 35px 0 60px;
+    color: #50134D;
+}
+
+/* Video */
+.hero-video {
+    display: block;
+    width: 75%;
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto;
+    margin-bottom: 80px;
+    margin-top: 100px;
+}
+
+
+.contact {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+/* Overskrift */
+.contact h2 {
+    text-align: center;
+    color: #50134D;
+    font-size: 24px;
+    margin-bottom: 45px;
+          font-family: "Archivo Black", sans-serif;
+
+}
+
+/* Formular */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Navn og mail ved siden af hinanden */
+.form-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* Inputfelter */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #c9c4c9;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 18px;
+    color: #50134D;
+}
+
+/* Placeholder tekst */
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #c9c4c9;
+    font-family: Georgia, serif;
+    font-size: 20px;
+}
+
+/* Kommentar */
+.contact-form textarea {
+    resize: vertical;
+    min-height: 250px;
+}
+
+/* Submit knap */
+.contact-form button {
+    background-color: #50134D;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 16px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    width: fit-content;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color:#50134D;
+}
+
+/*************** HEADER OG MENU ****************/
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    padding: 10px 15px;
+}
+
+.site-logo {
+    width: 250px;
+    margin: 0;
+}
+
+.site-logo img {
+    width: 120px;
+    height: auto;
+    display: block;
+}
+
+.site-nav {
+    margin: 0;
+    padding: 0;
+    align-self: flex-start;
+}
+
+.site-nav .burger {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.site-nav .burger .line {
+    display: block;
+    width: 28px;
+    height: 7px;
+    background-color: #40143f;
+}
+
+.site-nav [popover] {
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+.menu-list {
+    padding: 10px;
+    list-style: none;
+}
+
+.menu-list a {
+    display: block;
+    padding: 0.4rem 0;
+    color: #50134d;
+    text-decoration: none;
+}
+
+@media (width > 600px) {
+
+    .site-nav .burger {
+        display: none;
+    }
+
+    .site-nav .menu-list {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        position: static;
+        gap: 30px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        background: transparent;
+    }
+
+    .site-nav .menu-item {
+        font-size: 14px;
+        font-weight: 700;
+        margin: 0 15px;
+        font-family: "Lucida Sans", sans-serif;
+        color: #50134d;
+    }
+}
+
+h1 {
+    font-family: "Lucida Sans", sans-serif;
+}
